@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+motor
+python-dotenv
+pydantic-settings
+gspread
+google-auth

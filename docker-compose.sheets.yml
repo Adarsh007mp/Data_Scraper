@@ -1,0 +1,9 @@
+# Optional overlay for Google Sheets (service account file on the host).
+# Usage: docker compose -f docker-compose.yml -f docker-compose.sheets.yml up --build
+
+services:
+  backend:
+    environment:
+      GOOGLE_SERVICE_ACCOUNT_JSON: /app/credentials/service_account.json
+    volumes:
+      - ./backend/service_account.json:/app/credentials/service_account.json:ro
